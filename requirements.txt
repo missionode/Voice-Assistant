@@ -1,0 +1,11 @@
+openwakeword
+faster-whisper
+llama-cpp-python==0.2.90
+huggingface_hub
+sounddevice
+numpy
+scipy
+soundfile
+piper-tts
+duckduckgo-search
+requests
