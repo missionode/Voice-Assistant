@@ -1,0 +1,28 @@
+# General
+.DS_Store
+*.log
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.env
+.venv
+build/
+dist/
+*.egg-info/
+ai_assistant/
+
+# Models
+models/*.gguf
+models/.cache/
+
+# Piper TTS
+piper_resources/*.onnx
+piper_resources/*.onnx.json
+piper_resources/*.tar.gz
+piper_resources/piper/
